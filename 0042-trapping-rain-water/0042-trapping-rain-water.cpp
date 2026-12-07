@@ -1,29 +1,27 @@
 class Solution {
-public:
-    int trap(vector<int>& arr) {
-        
-    stack<int> st;  
-    int res = 0;
+ public:
+  int trap(vector<int>& height) {
 
-    for (int i = 0; i < arr.size(); i++) {
-       
-        while (!st.empty() && arr[st.top()] < arr[i]) {          
-            
-            int pop_height = arr[st.top()];
-            st.pop();
-          
-            if (st.empty())
-                break;
- 
-            int distance = i - st.top() - 1;
-          
-            int water = min(arr[st.top()], arr[i]) - pop_height;
+    if(height.empty()) return 0;
+    
+    int ans = 0;
+    int l = 0;
+    int r = height.size() - 1;
+    int maxL = height[l];
+    int maxR = height[r];
 
-            res += distance * water;
+    while(l < r){
+        if(maxL < maxR){
+            ans += maxL - height[l];
+            maxL = max(maxL, height[++l]);
         }
-        st.push(i);
+        else{
+            ans += maxR - height[r];
+            maxR = max(maxR, height[--r]);
+        }
     }
-    return res;
 
-    }
+
+    return ans;
+  }
 };
