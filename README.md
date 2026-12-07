@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0056-merge-intervals) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0435-non-overlapping-intervals) |
@@ -99,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0042-trapping-rain-water) |
 ## Hash Table
 |  |
 | ------- |
@@ -135,4 +139,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0347-top-k-frequent-elements) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
