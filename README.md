@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0435-non-overlapping-intervals) |
+| [0643-maximum-average-subarray-i](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0643-maximum-average-subarray-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0643-maximum-average-subarray-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
 |  |
