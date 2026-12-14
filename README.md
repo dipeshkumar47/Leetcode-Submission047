@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0056-merge-intervals) |
+| [0209-minimum-size-subarray-sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0435-non-overlapping-intervals) |
@@ -92,11 +93,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0643-maximum-average-subarray-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0209-minimum-size-subarray-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
 |  |
@@ -145,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0042-trapping-rain-water) |
+## Binary Search
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
