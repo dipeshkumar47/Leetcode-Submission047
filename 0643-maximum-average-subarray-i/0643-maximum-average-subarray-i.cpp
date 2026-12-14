@@ -6,10 +6,12 @@ public:
         int maxSum = windowSum;
 
         for(int i = k; i < nums.size() ; i++){
+
             windowSum += nums[i] - nums[i - k];
-            maxSum = max(maxSum, windowSum);
-        }   
+            maxSum = max(windowSum, maxSum);
+
+        }
 
         return static_cast<double>(maxSum) / k;
-    } 
+    }
 };
