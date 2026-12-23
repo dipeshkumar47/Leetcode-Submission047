@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0010-regular-expression-matching) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0020-valid-parentheses) |
+| [0076-minimum-window-substring](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0076-minimum-window-substring) |
 | [2409-count-days-spent-together](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/2409-count-days-spent-together) |
 ## Array
 |  |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0643-maximum-average-subarray-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/3364-minimum-positive-sum-subarray) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0076-minimum-window-substring](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0076-minimum-window-substring) |
 | [0347-top-k-frequent-elements](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0347-top-k-frequent-elements) |
 ## Backtracking
 |  |
