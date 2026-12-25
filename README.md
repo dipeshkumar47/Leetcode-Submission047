@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0018-4sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0045-jump-game-ii) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/dipeshkumar47/Leetcode-Submission047/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
